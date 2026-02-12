@@ -1,0 +1,24 @@
+# Build artifacts
+.pio/
+
+# Credentials (contains WiFi and WU secrets)
+credentials.ini
+.wifi-creds
+.wunderground-creds
+
+# IDE
+.vscode/
+.idea/
+
+# Claude Code
+.claude/
+
+# Reference repos (local only)
+_rtl_433_ref/
+Usersstumpagnesscodeholman-esp32_rtl_433_ref/
+
+# Dev notes
+PLAN.md
+
+# Junk
+nul
